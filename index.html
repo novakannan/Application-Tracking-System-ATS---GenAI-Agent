@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ATS Resume Tailorer</title>
+</head>
+<body>
+    <h1>Upload Resume and Job Description</h1>
+    <form action="/tailor" method="post" enctype="multipart/form-data">
+        <label>Resume PDF:</label><input type="file" name="resume"><br><br>
+        <label>Job Description:</label><br><textarea name="jd" rows="10" cols="50"></textarea><br><br>
+        <input type="submit" value="Tailor Resume">
+    </form>
+</body>
+</html>
